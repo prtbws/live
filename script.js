@@ -24,7 +24,7 @@ const PORTFOLIO_DATA = {
     { name: 'LinkedIn', href: 'https://www.linkedin.com/in/prtbws/', external: true, icon: 'linkedin' },
     { name: 'Twitter', href: 'https://x.com/prtbws', external: true, icon: 'x' },
     { name: 'Mail', href: 'mailto:prtbws@zohomail.in', external: false, icon: 'mail' },
-    { name: 'Resume', href: 'https://prtbws.github.io/portfolio/resume.pdf', external: true, icon: 'resume' },
+    { name: 'Resume', href: 'https://prtbws.github.io/live/resume.pdf', external: true, icon: 'resume' },
   ],
 
   projects: [
